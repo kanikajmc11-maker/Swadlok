@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,700;0,900;1,700&family=Plus+Jakarta+San`s:wght@400;600;700;800;900&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background: #FFF8F0;
+  color: #1A0A00;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #FFF3E8; }
+::-webkit-scrollbar-thumb { background: #E8610A; border-radius: 3px; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(36px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-16px); }
+}
+@keyframes pulse {
+  0%, 100% { opacity: 0.5; transform: scale(1); }
+  50%       { opacity: 1;   transform: scale(1.03); }
+}
+
+.anim-fadeup-1 { animation: fadeUp 0.9s ease both; }
+.anim-fadeup-2 { animation: fadeUp 0.9s ease 0.22s both; }
+.anim-fadeup-3 { animation: fadeUp 0.9s ease 0.44s both; }
+.anim-fadeup-4 { animation: fadeUp 0.9s ease 0.66s both; }
+.anim-float    { animation: float 5s ease-in-out infinite; }
+.anim-pulse    { animation: pulse 2.8s ease-in-out infinite; }

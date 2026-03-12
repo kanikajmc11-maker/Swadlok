@@ -1,0 +1,138 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(26,10,0,0.6);
+  backdrop-filter: blur(6px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 24px;
+  padding: 28px 28px 24px;
+  min-width: 370px;
+  max-width: 93vw;
+  max-height: 86vh;
+  overflow-y: auto;
+  box-shadow: 0 32px 96px rgba(26,10,0,0.25);
+  border: 2px solid #EDD5C0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.label {
+  color: #7A6050;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+.title {
+  color: #1A0A00;
+  font-size: 22px;
+  font-weight: 900;
+  font-family: 'Fraunces', serif;
+}
+
+.closeBtn {
+  background: #FFF3E8;
+  border: none;
+  color: #7A6050;
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  transition: background 0.2s;
+}
+.closeBtn:hover { background: #EDD5C0; }
+
+.empty {
+  text-align: center;
+  padding: 40px 0;
+  color: #7A6050;
+}
+.emptyIcon  { display: block; font-size: 52px; margin-bottom: 12px; }
+.emptyTitle { font-weight: 700; font-size: 16px; }
+.emptySub   { font-size: 13px; margin-top: 6px; }
+
+.items { }
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #EDD5C0;
+}
+
+.itemName { color: #1A0A00; font-weight: 700; font-size: 15px; }
+.itemMeta { color: #7A6050; font-size: 12px; margin-top: 2px; }
+
+.itemRight {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.itemTotal {
+  color: #E8610A;
+  font-weight: 900;
+  font-size: 16px;
+}
+
+.removeBtn {
+  background: #FEE2E2;
+  color: #C1121F;
+  border: none;
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  font-weight: 800;
+  transition: background 0.2s;
+}
+.removeBtn:hover { background: #FECACA; }
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 0 0;
+}
+
+.totalLabel  { color: #7A6050; font-weight: 700; font-size: 15px; }
+.totalAmount { color: #E8610A; font-weight: 900; font-size: 24px; }
+
+.checkoutBtn {
+  margin-top: 18px;
+  width: 100%;
+  background: linear-gradient(135deg, #E8610A 0%, #C1121F 100%);
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 15px 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 900;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(232,97,10,0.4);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.checkoutBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(232,97,10,0.5);
+}

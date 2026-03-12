@@ -1,0 +1,36 @@
+.wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.centered {
+  justify-content: center;
+  text-align: center;
+}
+
+.tag {
+  color: #E8610A;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.title {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(26px, 3.5vw, 46px);
+  font-weight: 900;
+  color: #1A0A00;
+  line-height: 1.1;
+}
+
+.italic {
+  color: #E8610A;
+  font-style: italic;
+}
