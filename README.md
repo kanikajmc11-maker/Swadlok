@@ -1,8 +1,8 @@
-Swadlok  — Indian Street Food Safari
+**Swadlok  — Indian Street Food Safari**
 
-A Dribbble-worthy React + Vite project showcasing the state dishes of all 29 States and 9 UTs of India.
+A premium React + Vite project showcasing the state dishes of all 29 States and 9 UTs of India.
 
-Getting Started
+**Getting Started**
 
  Install dependencies
 ```bash
@@ -22,7 +22,7 @@ npm run build
 
 ---
 
-Project Structure
+**Project Structure**
 
 ```
 swadlok/
@@ -46,7 +46,7 @@ swadlok/
 │       └── SectionHeader.jsx / .module.css
 ```
 
-## ✨ Features
+ **Features**
 - React 18 + Vite
 - CSS Modules (scoped styles per component)
 - Custom `useCart` hook
