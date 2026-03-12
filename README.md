@@ -1,3 +1,6 @@
+<img width="1323" height="634" alt="image" src="https://github.com/user-attachments/assets/c686b32e-17c3-485b-bfac-431299b91d69" />
+
+
 **Swadlok  — Indian Street Food Safari**
 
 A premium React + Vite project showcasing the state dishes of all 29 States and 9 UTs of India.
